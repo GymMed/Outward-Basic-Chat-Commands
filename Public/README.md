@@ -150,10 +150,10 @@ they need, as locking everything may lead to unintended gameplay changes.<br>
 
 To manually set up, do the following
 
-1. Create the directory: `Outward\BepInEx\plugins\OutwardBasicChatCommands\`.
+1. Create the directory: `Outward\BepInEx\plugins\OutwardChatCommandsTemplate\`.
 2. Extract the archive into any directory(recommend empty).
-3. Move the contents of the plugins\ directory from the archive into the `BepInEx\plugins\OutwardBasicChatCommands\` directory you created.
-4. It should look like `Outward\BepInEx\plugins\OutwardBasicChatCommands\OutwardBasicChatCommands.dll`
+3. Move the contents of the plugins\ directory from the archive into the `BepInEx\plugins\OutwardChatCommandsTemplate\` directory you created.
+4. It should look like `Outward\BepInEx\plugins\OutwardChatCommandsTemplate\OutwardChatCommandsTemplate.dll`
    Launch the game.
 
 ### If you liked the mod leave a star on [GitHub](https://github.com/GymMed/Outward-Basic-Chat-Commands) it's free

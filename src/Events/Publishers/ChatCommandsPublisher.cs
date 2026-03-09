@@ -1,4 +1,4 @@
-﻿using OutwardBasicChatCommands.Utility.Enums;
+using OutwardBasicChatCommands.Utility.Enums;
 using OutwardBasicChatCommands.Utility.Helpers;
 using OutwardModsCommunicator.EventBus;
 using System;
@@ -48,11 +48,13 @@ namespace OutwardBasicChatCommands.Events.Publishers
                 return;
             }
 
+            int currentMax = ChatMaxMessagesTracker.GetTrackedDefaultMax();
+
             arguments.TryGetValue("show", out string showArg);
 
             if(string.IsNullOrWhiteSpace(showArg) || string.Equals(showArg, "true"))
             {
-                ChatHelpers.SendChatLog(panel, $"Currently chat panel can contain {panel.MaxMessageCount} messages!", ChatLogStatus.Warning);
+                ChatHelpers.SendChatLog(panel, $"Currently chat panel can contain {currentMax} messages!", ChatLogStatus.Warning);
             }
 
             arguments.TryGetValue("amount", out string amountArg);
@@ -72,6 +74,7 @@ namespace OutwardBasicChatCommands.Events.Publishers
             }
 
             panel.MaxMessageCount = amount;
+            ChatMaxMessagesTracker.TrackCurrentValue(panel);
             ChatHelpers.SendChatLog(panel, $"Chat panel now will hold {amount} messages!", ChatLogStatus.Success);
         }
     }

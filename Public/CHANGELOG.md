@@ -1,5 +1,12 @@
 ## Changelog
 
+### Release 0.1.1 Version
+
+#### Fixed
+
+-   Made <code>maxChatMessages</code> command compatible with chat commands
+    manager v.0.1.0.
+
 ### Release 0.1.0 Version
 
 #### Added
