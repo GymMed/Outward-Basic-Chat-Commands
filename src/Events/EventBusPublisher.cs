@@ -36,10 +36,34 @@ namespace OutwardBasicChatCommands.Events
             ChatCommandsPublisher.SendAddMaxChatMessagesCommand();
 
             SkillCommandsPublisher.SendAddSkillsCommand();
+            SkillCommandsPublisher.SendAddLearnSkillCommand();
+            SkillCommandsPublisher.SendAddForgetSkillCommand();
+            SkillCommandsPublisher.SendAddUseSkillCommand();
 
             CharacterVisualsPublisher.SendAddSetVisualsCommand();
 
             ModsCommunicatorPublisher.SendCfgToXmlCommand();
+
+            RecipeCommandsPublisher.SendAddRecipesCommand();
+            RecipeCommandsPublisher.SendAddLearnRecipeCommand();
+            RecipeCommandsPublisher.SendAddForgetRecipeCommand();
+
+            StatusEffectsCommandsPublisher.SendAddStatusEffectsCommand();
+            StatusEffectsCommandsPublisher.SendAddStatusEffectsAllCommand();
+            StatusEffectsCommandsPublisher.SendAddAddStatusEffectCommand();
+            StatusEffectsCommandsPublisher.SendAddRemoveStatusEffectCommand();
+            StatusEffectsCommandsPublisher.SendAddCleanseStatusCommand();
+
+            CheatCommandsPublisher.SendAddNoClipCommand();
+
+            SceneEnemiesCommandsPublisher.SendAddSceneEnemiesCommand();
+
+            SeasonsCommandsPublisher.SendAddSeasonsCommand();
+            SeasonsCommandsPublisher.SendAddSetSeasonCommand();
+
+#if DEBUG
+            // CheatCommandsPublisher.SendAddCameraDiagCommand(); // disabled: too noisy, use manual CameraTraceListener spawn if needed
+#endif
         }
     }
 }

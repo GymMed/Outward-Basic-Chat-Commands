@@ -1,0 +1,30 @@
+namespace OutwardBasicChatCommands.Utility.Enums
+{
+    public enum UniqueArenaBosses
+    {
+        Ash_Giant_Highmonk,
+        Brand_Squire,
+        Breath_of_Darkness,
+        Calixa_Boss,
+        Concealed_Knight,
+        Elite_Alpha_Tuanosaur,
+        Elite_Ash_Giant,
+        Elite_Beast_Golem,
+        Elite_Boozu,
+        Elite_Burning_Man,
+        Elite_Crescent_Shark,
+        Elite_Crimson_Avatar,
+        Elite_Gargoyle_Alchemist,
+        Elite_Gargoyle_Mage,
+        Elite_Gargoyle_Warrior,
+        Elite_Mantis_Shrimp,
+        Elite_Sublime_Shell,
+        Elite_Torcrab,
+        Grandmother,
+        Immaculate_Dreamer,
+        Immaculates_Bird,
+        Light_Mender,
+        Plague_Doctor,
+        Troglodyte_Queen,
+    }
+}

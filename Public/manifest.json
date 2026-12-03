@@ -1,8 +1,8 @@
 {
 	"name": "Basic_Chat_Commands",
-	"version_number": "0.1.1",
+	"version_number": "0.2.0",
 	"website_url": "https://github.com/GymMed/Outward-Basic-Chat-Commands",
-	"description": "Provides basic chat commands to outward. Ex.: /follow , /setVisuals , /cfgToXml",
+	"description": "Provides basic chat commands to outward. Ex.: /follow , /setVisuals , /noclip , /cfgToXml",
 	"dependencies": [
 		"GymMed-Chat_Commands_Manager-0.1.0",
 		"GymMed-Mods_Communicator-1.2.0",
