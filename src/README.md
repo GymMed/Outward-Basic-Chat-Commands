@@ -16,6 +16,9 @@
 	<a href="https://github.com/GymMed/Outward-Mods-Communicator/releases/latest">
 		<img src="https://img.shields.io/badge/Mods_Communicator-v1.2.0-D4BD00" alt="Mods Communicator Version">
 	</a>
+	<a href="https://github.com/GymMed/Outward-Chat-Commands-Manager/releases/latest">
+		<img src="https://img.shields.io/badge/Chat_Commands_Manager-+v0.1.0-66ff66" alt="Chat Commands Manager Version">
+	</a>
 </div>
 
 <div align="center">
